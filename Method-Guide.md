@@ -22,4 +22,13 @@ This method allows you to create a zone by specifying an XPath string.
 
     $page->register_with_xpath($xpath,$name);
 
+# Primary AEWrapper methods
 
+## register_as
+This method allows you to select the current child as the zone to be "bookmarked" as a named area. This command will be passed back up the tree to the XPage object where it will be remembered. It can then be accessed via get_zone any time you like.
+
+    $page->register_as($name);
+
+## go_back_up_by_one
+
+Gives you an object corisponsing to the parent element.
