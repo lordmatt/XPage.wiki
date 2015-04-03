@@ -58,3 +58,7 @@ As this method can be chained it is possible to do rather silly things with it.
     $page->updateTitle('My rubbish website')->updateTitle('opps')->updateTitle('My wonderful website');
 
 In the above example only the last value has any real impact on the XHTML generated and the first two calls are utterly pointless.
+
+# Debugging and error logging
+
+See [[XPage Debug Mode]] and [[XPage Logging]]
