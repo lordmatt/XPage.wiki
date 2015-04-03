@@ -1,1 +1,1 @@
-XPage was created by Brit Geek [Lord Matt](http://lordmatt.co.uk).
+XPage was created by Brit Geek [Lord Matt](http://lordmatt.co.uk). It is a work in progress but is probably nearing compleation. It is used in a few other projects like [Nucleus Edge](https://github.com/lordmatt/Nucleus-Edge).
