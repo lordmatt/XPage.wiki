@@ -5,6 +5,7 @@ The cook book for XPage details recipies for doing common things with XPage.
 There are two ways of initilising your XPage object string and file.
 
 == Getting started with a string
+
 `<?php`
 
 `require_once(/path/to/Xpage.php);`
@@ -36,3 +37,12 @@ There are two ways of initilising your XPage object string and file.
 `</body>`
 
 `</html>');`
+
+== Getting started with a file
+
+`<?php`
+
+`require_once(/path/to/Xpage.php);`
+
+`$page = new XPage('/path/to/file.xhtml',true);`
+
