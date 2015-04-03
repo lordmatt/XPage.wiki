@@ -1,3 +1,5 @@
+_This page is about the debug features of XPage for logging and errors see [[XPage Logging]]_
+
 # Debugging XPage
 
 There are five methods used for debugging. By default debug mode is set to off. Unless you are tinkering with a custom extension of XPage it is probably best to leave these methods alone.
