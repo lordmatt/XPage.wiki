@@ -37,7 +37,22 @@ This method allows you to select the current child as the zone to be "bookmarked
 Gives you an object corisponsing to the parent element.
 
 # Primary AdvElement methods
-AdvElement extends simpleXMLElement so you have access to all of the SimpleXML methods. In addtion tot hose you have:
+AdvElement extends simpleXMLElement so you have access to all of the SimpleXML methods. You will have access to these methods even if you force the stack to give you a direct simpleXML object.
+
+## SimpleXMLmethods
+* addAttribute — Adds an attribute to the SimpleXML element
+* addChild — Adds a child element to the XML node
+* asXML — Return a well-formed XML string based on SimpleXML element
+* attributes — Identifies an element's attributes
+* children — Finds children of given node
+* count — Counts the children of an element
+* getDocNamespaces — Returns namespaces declared in document
+* getName — Gets the name of the XML element
+* getNamespaces — Returns namespaces used in document
+* registerXPathNamespace — Creates a prefix/ns context for the next XPath query
+* saveXML — Alias of SimpleXMLElement::asXML
+* __toString — Returns the string content
+* xpath — Runs XPath query on XML data
 
 ## prependChild
 This works in exactly the same way as addChild except that the child is added to the start not the end.
