@@ -83,3 +83,7 @@ Now let us imagine that you are not so sure that the xHTML is well formed (for s
     $page->getZone('content')->importChild($child);
 
 What we have done is use XPage's DOM methods to cope with any poor HTML and try and get a simpleXMLElement from it anyway. We have to ask for the simpleXML object directly as XPage's page() method actually gives you a deligation wrapper.
+
+# Accessing a document area by array
+
+See [[hacks and work arrounds]]
