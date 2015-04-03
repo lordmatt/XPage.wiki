@@ -46,3 +46,15 @@ Once the zone is set it can be accessed at any time:
 
     $bob = $page->getZone('header');
     $bob->addChild('h1','My wonderful website');
+
+# Adding a title tag
+
+In earlier drafts of XPage adding a title was more than a little complicated. As of the 3rd April 2015 update there is now a method for setting this. The title tag is not added to the XHTML until `$page->asHTML();` is called.
+
+    $page->updateTitle('My wonderful website');
+
+As this method can be chained it is possible to do rather silly things with it.
+
+    $page->updateTitle('My rubbish website')->updateTitle('opps')->updateTitle('My wonderful website');
+
+In the above example only the last value has any real impact on the XHTML generated and the first two calls are utterly pointless.
