@@ -62,3 +62,24 @@ In the above example only the last value has any real impact on the XHTML genera
 # Debugging and error logging
 
 See [[XPage Debug Mode]] and [[XPage Logging]]
+
+# How to add a block of HTML to your page.
+
+Let us imagine that you have already set an output zone called 'content' and that you have a bunch of HTML in the form of a string `$MyHTML`.
+
+    $child = simplexml_load_string($MyHTML);
+    $page->getZone('content')->importChild($child);
+
+Or, in one line
+
+     $page->getZone('content')->importChild(simplexml_load_string($MyHTML));
+
+Yes, it really is that simple. As long as your xHTML was sufficiently well formed to import into a simpleXMLElement it can be added to the document with great ease. 
+
+Now let us imagine that you are not so sure that the xHTML is well formed (for some reason). Well, XPage can cope with that too but the process is a bit more complex.
+
+    $myBit = new XPage($MyHTML);
+    $child = $myBit->page()->actual_simpleXML_obj_please();
+    $page->getZone('content')->importChild($child);
+
+What we have done is use XPage's DOM methods to cope with any poor HTML and try and get a simpleXMLElement from it anyway. We have to ask for the simpleXML object directly as XPage's page() method actually gives you a deligation wrapper.
