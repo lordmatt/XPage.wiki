@@ -47,3 +47,14 @@ There are two ways of initilising your XPage object string and file.
 
 `$page = new XPage('/path/to/file.xhtml',true);`
 
+# Defining a zone
+
+Generally you will want to specify one ormore zones where output is to be expected. This can allow for radically different document formats without the need for the code dealing with those formats to have any awareness of the format changes.
+
+`$page->page()->body->header->register_as('header');`
+
+Once the zone is set it can be accessed at any time:
+
+`$bob = $page->getZone('header');`
+
+`$bob->addChild('h1','My wonderful website');`
