@@ -1,3 +1,5 @@
+Other public methods do exist but mostly they are used for allowing the stack to talk to itself.
+
 # Primary XPage methods
 
 ## get_zone
@@ -23,6 +25,7 @@ This method allows you to create a zone by specifying an XPath string.
     $page->register_with_xpath($xpath,$name);
 
 # Primary AEWrapper methods
+AEWrapper is a deligation wrapper onto an extended SimpleXMLElement so you also have access to all of the simpleXML methods.
 
 ## register_as
 This method allows you to select the current child as the zone to be "bookmarked" as a named area. This command will be passed back up the tree to the XPage object where it will be remembered. It can then be accessed via get_zone any time you like.
@@ -32,3 +35,12 @@ This method allows you to select the current child as the zone to be "bookmarked
 ## go_back_up_by_one
 
 Gives you an object corisponsing to the parent element.
+
+# Primary AdvElement methods
+AdvElement extends simpleXMLElement so you have access to all of the SimpleXML methods. In addtion tot hose you have:
+
+## prependChild
+This works in exactly the same way as addChild except that the child is added to the start not the end.
+
+## importChild
+Imports an XML element from elsewhere and adds it to the tree using DOM.
